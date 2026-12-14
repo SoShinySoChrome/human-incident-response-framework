@@ -16,6 +16,8 @@ This repository contains the **Human Incident Response Framework**, a practition
 
 ---
 
+**Read it on the web:** [soshinysochrome.github.io/human-incident-response-framework](https://soshinysochrome.github.io/human-incident-response-framework/) — every document, plus the talk.
+
 ## Why This Exists
 
 Cybersecurity has one word for what this work does to people, and it's the wrong word for most of it.
@@ -25,6 +27,12 @@ Four distinct injuries get filed under "burnout." **Burnout** is workload injury
 Each has a different cause, a different signal, and a different fix. Only one responds to time off. Calling all four burnout means three of them get the wrong treatment, and the people carrying them conclude that nothing works.
 
 Adjacent professions solved this decades ago. This framework borrows their work.
+
+## The Talk
+
+<a href="https://www.youtube.com/watch?v=vGGQOLqD5J0"><img src="https://img.youtube.com/vi/vGGQOLqD5J0/hqdefault.jpg" width="480" alt="You Can't Patch Burnout — closing keynote, CYBR.SEC.CON 2026"></a>
+
+**[You Can't Patch Burnout: VPNFilter, the Defender's Toll, and the Playbook Nobody Writes](https://www.youtube.com/watch?v=vGGQOLqD5J0)** — closing keynote, CYBR.SEC.CON, Houston, September 2026. The argument, delivered to a room, including the incident that put me on this.
 
 ## Repository Contents
 
