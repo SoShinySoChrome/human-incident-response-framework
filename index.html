@@ -79,6 +79,12 @@
   .injury{border-left:2px solid var(--navy); padding-left:1.1rem}
   .injury p{margin:0; font-size:1rem; line-height:1.6; color:var(--muted)}
 
+  /* the talk */
+  .video{max-width:46rem}
+  .video .frame{position:relative; aspect-ratio:16/9; width:100%; background:#000; border:1px solid var(--rule)}
+  .video iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
+  .video .cap{font-family:"IBM Plex Sans",sans-serif; font-size:.88rem; color:var(--muted); margin-top:.75rem}
+
   /* documents */
   .docs{display:grid; gap:1.5rem; margin-top:.4rem}
   @media(min-width:46rem){.docs{grid-template-columns:repeat(3,1fr); gap:2rem}}
@@ -102,6 +108,7 @@
   footer p{margin-bottom:.85rem; max-width:70ch}
   code{font-family:"IBM Plex Sans",monospace; font-size:.93em; background:#eef0f3; padding:.1em .35em; border-radius:2px}
   @media(prefers-reduced-motion:reduce){*{transition:none!important; animation:none!important}}
+  @media print{.video .frame{display:none}}
 </style>
 </head>
 <body>
@@ -162,6 +169,25 @@
     <p style="margin-top:1.9rem; max-width:62ch; color:var(--muted)">
       Each has a different cause, a different signal, and a different fix. Calling all four burnout means three of them get the wrong treatment, and the people carrying them conclude that nothing works.
     </p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The talk</h2>
+    <p class="measure" style="margin-bottom:1.6rem">The argument, delivered to a room, including the incident that put me on this. If you want the shape of it before committing to fifty pages, start here.</p>
+    <div class="video">
+      <div class="frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/vGGQOLqD5J0"
+          title="The Human Incident Response Framework — conference talk by Joe Marshall"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; encrypted-media; picture-in-picture; web-share"></iframe>
+      </div>
+      <p class="cap">If the player doesn't load, <a href="https://www.youtube.com/watch?v=vGGQOLqD5J0">watch it on YouTube</a>.</p>
+    </div>
   </div>
 </section>
 
